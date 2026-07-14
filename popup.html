@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIPAE</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Aulas SIPAE</h1>
+
+    <button id="abrirImportador" class="secundario">Importar aulas.json</button>
+
+    <div class="status" id="status">Nenhum arquivo importado.</div>
+
+    <div class="aula" id="aulaAtual">
+      <strong>Aula atual</strong>
+      <div id="resumo">—</div>
+    </div>
+
+    <button id="preencher" class="primario">Preencher próxima aula</button>
+    <button id="anterior">Voltar uma aula</button>
+    <button id="avancar">Avançar sem preencher</button>
+    <button id="reiniciar">Voltar para a primeira aula</button>
+    <button id="diagnostico">Copiar diagnóstico da página</button>
+    
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Importar aulas SIPAE</title>
+  <link rel="stylesheet" href="importar.css">
+</head>
+<body>
+  <main>
+    <h1>Importar aulas do SIPAE</h1>
+    <p>Selecione o arquivo <strong>aulas.json</strong>.</p>
+
+    <label class="arquivo">
+      <input id="arquivo" type="file" accept=".json,application/json">
+    </label>
+
+    <div id="mensagem" class="mensagem">Nenhum arquivo selecionado.</div>
+
+    <section id="resumo" hidden>
+      <h2>Resumo</h2>
+      <p id="quantidade"></p>
+      <p id="primeira"></p>
+      <button id="voltar">Voltar ao SIPAE</button>
+    </section>
+  </main>
+  <script src="importar.js"></script>
+</body>
+</html>
